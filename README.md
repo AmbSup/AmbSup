@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hallo, ich bin Martin Amon
 
-<!--
-**AmbSup/AmbSup** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ich entwickle KI-Anwendungen und Automatisierungen, die konkrete Abläufe vereinfachen.
 
-Here are some ideas to get you started:
+## Ausgewähltes Projekt
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [VoiceContext](https://github.com/AmbSup/VoiceContext)
+Eine persönliche KI-Kontext-Engine mit Live-Sprachdialog. Das Projekt verbindet eine Flutter-App mit einer Next.js-Web-App und Supabase.
+
+## Arbeitsbereiche
+
+- KI-Anwendungen und Sprachdialoge 
+- Web- und Mobile-Entwicklung
+- Datenbanken und Automatisierung
+- In Kombination Berater, Prozessmanager und Geschäftführungs Expertise
+
+## Kontakt
+
+- [Website](https://app.neuronic-automation.ai/)
+
+
