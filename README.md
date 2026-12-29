@@ -1,21 +1,19 @@
-# Hallo, ich bin Martin Amon
+# Martin Amon
 
-Ich entwickle KI-Anwendungen und Automatisierungen, die konkrete Abläufe vereinfachen.
+Ich verbinde KI, Softwareentwicklung und Prozessoptimierung, um Geschäftsabläufe einfacher und effizienter zu machen.
 
 ## Ausgewähltes Projekt
 
 ### [VoiceContext](https://github.com/AmbSup/VoiceContext)
-Eine persönliche KI-Kontext-Engine mit Live-Sprachdialog. Das Projekt verbindet eine Flutter-App mit einer Next.js-Web-App und Supabase.
+Eine persönliche KI-Kontext-Engine mit Live-Sprachdialog. Das Projekt verbindet eine Flutter-App, eine Next.js-Web-App und Supabase.
 
-## Arbeitsbereiche
+## Schwerpunkte
 
-- KI-Anwendungen und Sprachdialoge 
+- KI-Anwendungen und Prozessautomatisierung
+- Sprachbasierte Anwendungen
 - Web- und Mobile-Entwicklung
-- Datenbanken und Automatisierung
-- In Kombination Berater, Prozessmanager und Geschäftführungs Expertise
+- Beratung und Prozessmanagement
 
 ## Kontakt
 
-- [Website](https://app.neuronic-automation.ai/)
-
-
+[Website: Neuronic](https://app.neuronic-automation.ai/)
